@@ -1,0 +1,289 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>PocketScope | Case Study</title>
+    <link rel="stylesheet" href="../../project.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="../../index.html">← Aden Osman / Portfolio</a>
+        <span>01 · PRODUCT DISCOVERY</span>
+    </header>
+
+    <section class="banner green">
+
+        <div class="eyebrow">PERSONAL FINANCE · STUDENT SEGMENT</div>
+
+        <h1>PocketScope<span>.</span></h1>
+
+        <p>
+            Helping students turn scattered spending information into
+            clearer, more confident money decisions.
+        </p>
+
+        <div class="tags">
+            <span>Discovery</span>
+            <span>MVP definition</span>
+            <span>Metrics</span>
+            <span>Prototype</span>
+        </div>
+
+    </section>
+
+    <main class="content">
+
+        <div class="notice">
+            <b>SELF-INITIATED CONCEPT / HYPOTHESIS STAGE</b>
+
+            <p>
+                Problem assumptions and example data are hypotheses, not
+                validated research. No interviews, user outcomes or business
+                results are claimed by this demo.
+            </p>
+        </div>
+
+        <div class="row">
+
+            <div>
+                <div class="eyebrow">01 / PROBLEM HYPOTHESIS</div>
+
+                <h2>
+                    Students may know what they spent, but not what to do next.
+                </h2>
+            </div>
+
+            <p>
+                Students managing limited monthly funds may have expenses
+                spread across cards, cash and payment apps. A transaction
+                list shows what happened without making the next useful
+                action obvious. Hypothesis: a simple spending overview
+                paired with understandable budget signals could help users
+                act earlier.
+            </p>
+
+        </div>
+
+        <div class="eyebrow">02 / INTERACTIVE PROTOTYPE</div>
+
+        <h2>Explore the money overview</h2>
+
+        <p class="muted">
+            All transactions are fictional sample data. Change category
+            budgets to see local updates.
+        </p>
+
+        <div class="app">
+
+            <div class="apphead">
+
+                <div>
+                    <b>PocketScope</b>
+                    <small>STUDENT MONEY OVERVIEW · DEMO</small>
+                </div>
+
+                <span class="pill">SAMPLE DATA</span>
+
+            </div>
+
+            <div class="stats">
+
+                <div>
+                    <small>SPENT</small>
+                    <b id="spent">$1,284</b>
+                </div>
+
+                <div>
+                    <small>REMAINING</small>
+                    <b id="remain">$216</b>
+                </div>
+
+                <div>
+                    <small>TRANSACTIONS</small>
+                    <b>12</b>
+                </div>
+
+            </div>
+
+            <div class="grid">
+
+                <div class="panel">
+                    <h3>Spending categories</h3>
+                    <div id="cats"></div>
+                </div>
+
+                <div class="panel">
+                    <h3>Budget controls</h3>
+                    <div id="budgets"></div>
+                </div>
+
+            </div>
+
+            <div class="panel insight">
+
+                <b>✦ Product insight</b>
+
+                <p id="insight"></p>
+
+            </div>
+
+            <div class="panel">
+
+                <h3>Recent transactions</h3>
+
+                <div class="tablewrap">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>MERCHANT</th>
+                                <th>CATEGORY</th>
+                                <th>DATE</th>
+                                <th>AMOUNT</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="tx"></tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="row">
+
+            <div>
+                <div class="eyebrow">03 / MVP SCOPE</div>
+                <h2>Start with the smallest useful loop.</h2>
+            </div>
+
+            <div>
+
+                <h3>In MVP</h3>
+
+                <ul>
+                    <li>Monthly spending summary</li>
+                    <li>Category breakdown</li>
+                    <li>Editable category budgets</li>
+                    <li>One explainable insight</li>
+                </ul>
+
+                <h3>Out of scope initially</h3>
+
+                <ul>
+                    <li>Bank linking or financial advice</li>
+                    <li>Credit scoring or investing</li>
+                    <li>Social leaderboards</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="row">
+
+            <div>
+                <div class="eyebrow">04 / VALIDATION PLAN</div>
+                <h2>Research before scaling.</h2>
+            </div>
+
+            <div>
+
+                <p>
+                    Interview 5–8 students who manage their own expenses.
+                    Ask about the last time they were surprised by spending,
+                    their current workaround and what they did next.
+                    Avoid pitching the app during discovery.
+                </p>
+
+                <p>
+                    Usability tasks: find the top spending category, set
+                    a limit, and explain what the insight suggests. Observe
+                    completion, hesitation and misunderstanding. Publish
+                    findings only after real sessions.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="row">
+
+            <div>
+                <div class="eyebrow">05 / SUCCESS METRICS</div>
+                <h2>Measure useful behaviour.</h2>
+            </div>
+
+            <div class="metricgrid">
+
+                <div>
+                    <b>Activation</b>
+                    <span>
+                        New users who add/categorise a first transaction
+                    </span>
+                </div>
+
+                <div>
+                    <b>Task success</b>
+                    <span>
+                        Users who find top category without help
+                    </span>
+                </div>
+
+                <div>
+                    <b>Budget adoption</b>
+                    <span>
+                        Users who set at least one category budget
+                    </span>
+                </div>
+
+                <div>
+                    <b>Return usage</b>
+                    <span>
+                        Users revisiting the overview within 7 days
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="row">
+
+            <div>
+                <div class="eyebrow">06 / PRODUCT DECISION</div>
+                <h2>Validate the insight before adding complexity.</h2>
+            </div>
+
+            <p>
+                Do not add automatic bank connections until research proves
+                manual entry is a meaningful barrier and users trust the
+                value. First test whether the category summary and budget
+                signal are understandable and useful. If users do not act,
+                investigate relevance, timing and trust before adding
+                features.
+            </p>
+
+        </div>
+
+        <div class="next">
+
+            <a href="../learnloop/index.html">Next: LearnLoop →</a>
+
+            <a href="../../index.html">Portfolio ↑</a>
+
+        </div>
+
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
